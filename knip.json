@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "ignoreExportsUsedInFile": true,
+  "entry": [
+    "components/ui/**/*.{ts,tsx}",
+    "hooks/**/*.{ts,tsx}",
+    "lib/safe-action.ts",
+    "lib/actions/**/*.ts",
+    "lib/schemas/**/*.ts",
+    "stores/**/*.ts",
+    "app/**/_components/**/*.{ts,tsx}"
+  ],
+  "ignoreDependencies": ["@biomejs/biome", "motion"]
+}
